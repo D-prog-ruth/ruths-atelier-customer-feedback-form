@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ruth's Atelier Airtable Form</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #fdf6f0; /* soft neutral background */
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .form-container {
+      width: 80%;
+      max-width: 800px;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .form-container h2 {
+      margin-bottom: 20px;
+      color: #6b3e26; /* warm brown accent */
+    }
+
+    .logo {
+      max-width: 120px;
+      margin-bottom: 15px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    .brand-footer {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #6b3e26;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <!-- Add your logo here -->
+    <img src="logo.png" alt="Ruth's Atelier Logo" class="logo">
+
+    <h2>Submit Your Details</h2>
+    <!-- Your actual Airtable embed link -->
+    <iframe src="https://airtable.com/app7AFmuORLHsdIKw/shroMCKbUVHoz4Mjx"></iframe>
+
+    <div class="brand-footer">Ruth’s Atelier © 2026</div>
+  </div>
+</body>
+</html>
